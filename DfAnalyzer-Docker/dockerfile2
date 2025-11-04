@@ -1,0 +1,20 @@
+FROM vitorss/dataflow_analyzer:latest
+
+# Set the MonetDB version to be installed
+ENV MONETDB_VERSION=11.43.15
+
+# Download MonetDB packages
+RUN wget -q https://www.monetdb.org/downloads/deb/archive/stretch/monetdb-client_${MONETDB_VERSION}_amd64.deb \
+    && wget -q https://www.monetdb.org/downloads/deb/archive/stretch/libmonetdb-client25_${MONETDB_VERSION}_amd64.deb \
+    && wget -q https://www.monetdb.org/downloads/deb/archive/stretch/libmonetdb-stream25_${MONETDB_VERSION}_amd64.deb \
+    && wget -q https://www.monetdb.org/downloads/deb/archive/stretch/libmonetdb25_${MONETDB_VERSION}_amd64.deb
+
+# Install MonetDB packages and clean up
+RUN dpkg -i libmonetdb-stream25_${MONETDB_VERSION}_amd64.deb \
+    && dpkg -i libmonetdb-client25_${MONETDB_VERSION}_amd64.deb \
+    && dpkg -i libmonetdb25_${MONETDB_VERSION}_amd64.deb \
+    && dpkg -i monetdb-client_${MONETDB_VERSION}_amd64.deb \
+    && rm -f monetdb-client_${MONETDB_VERSION}_amd64.deb \
+    && rm -f libmonetdb-client25_${MONETDB_VERSION}_amd64.deb \
+    && rm -f libmonetdb-stream25_${MONETDB_VERSION}_amd64.deb \
+    && rm -f libmonetdb25_${MONETDB_VERSION}_amd64.deb

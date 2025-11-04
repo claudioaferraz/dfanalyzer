@@ -1,0 +1,62 @@
+Se você desejar expandir no futuro, algumas ideias que podem ser agregadas:
+
+    tempo total de execução por task (já está parcialmente na performance e no task)
+
+    versão do código da aplicação, se houver uso de Git (via git rev-parse HEAD)
+
+    variáveis de ambiente relevantes, caso esteja em contêineres com configurações especiais
+
+    parâmetros de entrada ou flags do script, se for um pipeline parametrizado
+
+----------------------
+
+✅ Metadados de execução que você pode coletar
+🧑‍💻 Quem executou
+Nome	Como obter
+executed_by	getpass.getuser()
+user_id (Linux)	os.getuid()
+
+🖥️ Máquina executora
+Nome	Como obter
+hostname	socket.gethostname()
+ip_address	socket.gethostbyname(...)
+platform	platform.system()
+os_version	platform.version()
+
+🧭 Ambiente de execução
+Nome	Como obter
+cwd	os.getcwd()
+python_version	platform.python_version()
+script_path	__file__
+env_vars	os.environ (ex: PATH, USER, etc.)
+
+🕰️ Tempo
+Nome	Como obter
+start_time	datetime.now() no início da task
+end_time	datetime.now() no fim
+execution_duration_s	time.time() antes/depois
+
+📦 Dados do arquivo
+Nome	Como obter
+video_path	você já coleta
+file_size_bytes	os.path.getsize(video_path)
+file_hash_md5	via hashlib.md5(open(...).read()).hexdigest()
+
+🌦️ Contexto externo (requer APIs)
+Nome	Como obter
+clima_atual	Via API externa (OpenWeather, etc.)
+umidade, vento	Idem
+local_time_zone	time.tzname ou pytz + localização
+
+🧠 Lógica aplicada / decisões
+Nome	Como obter ou definir
+modelo_usado	Versão de modelo de ML aplicado
+parâmetros_execução	Hiperparâmetros, limites, thresholds
+ações_tomadas	Ex: alerta emitido, vídeo descartado
+
+✅ Como registrar isso no DFAnalyzer?
+Forma	Como fazer
+🔹 Como atributo do Set	Adicionar em Set(...) e usar no Element(...)
+🔸 Como atributo da Task	task.add_attribute(Attribute(...)) (não persiste no banco padrão)
+🔸 Como description na Task	task.set_description(...) (vai pra tabela performance)
+🔹 Como Set separado	Criar iExecutionMetadata com todos esses campos

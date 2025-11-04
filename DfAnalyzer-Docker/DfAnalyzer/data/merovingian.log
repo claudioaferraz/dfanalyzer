@@ -1,0 +1,146 @@
+2025-02-28 17:23:10 MSG merovingian[3985]: Merovingian 11.51.5 (Aug2024-SP1) starting
+2025-02-28 17:23:10 MSG merovingian[3985]: monitoring dbfarm /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data
+2025-02-28 17:23:10 MSG merovingian[3985]: accepting connections on TCP socket ip6-localhost:50000
+2025-02-28 17:23:10 MSG merovingian[3985]: accepting connections on TCP socket localhost:50000
+2025-02-28 17:23:10 MSG merovingian[3985]: accepting connections on UNIX domain socket /tmp/.s.monetdb.50000
+2025-02-28 17:23:10 MSG discovery[3985]: listening for UDP messages on ip6-localhost:50000
+2025-02-28 17:23:10 MSG discovery[3985]: listening for UDP messages on localhost:50000
+2025-02-28 17:23:10 MSG control[3985]: accepting connections on UNIX domain socket /tmp/.s.merovingian.50000
+2025-02-28 17:23:10 MSG control[3985]: (local): served status list
+2025-02-28 17:23:10 MSG control[3985]: (local): created database 'dataflow_analyzer'
+2025-02-28 17:23:10 MSG control[3985]: (local): served status list
+2025-02-28 17:23:10 MSG control[3985]: (local): released database 'dataflow_analyzer'
+2025-02-28 17:23:10 MSG control[3985]: (local): served status list
+2025-02-28 17:23:10 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 0s/0s/0s, crash average: 0.00 0.00 0.00 (0-0=0)
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:23:11 MSG dataflow_analyzer[4004]: # MonetDB/SQL module loaded
+2025-02-28 17:23:11 ERR dataflow_analyzer[4004]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:23:11 ERR dataflow_analyzer[4004]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:23:15 MSG merovingian[3985]: database 'dataflow_analyzer' (4004) has exited with exit status 1
+2025-02-28 17:23:15 ERR control[3985]: !monetdbd: an internal error has occurred 'database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 17:23:16 ERR merovingian[3985]: client error: database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 17:23:16 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 1s/1s/1s, crash average: 0.00 0.00 0.00 (1-1=0)
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:23:17 MSG dataflow_analyzer[4024]: # MonetDB/SQL module loaded
+2025-02-28 17:23:17 ERR dataflow_analyzer[4024]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:23:17 ERR dataflow_analyzer[4024]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:23:21 MSG merovingian[3985]: database 'dataflow_analyzer' (4024) has exited with exit status 1
+2025-02-28 17:36:48 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 1s/1s/1s, crash average: 0.00 0.00 0.00 (2-2=0)
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:36:49 MSG dataflow_analyzer[4160]: # MonetDB/SQL module loaded
+2025-02-28 17:36:49 ERR dataflow_analyzer[4160]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:36:49 ERR dataflow_analyzer[4160]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:36:53 MSG merovingian[3985]: database 'dataflow_analyzer' (4160) has exited with exit status 1
+2025-02-28 17:36:53 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (3-3=0)
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:36:54 MSG dataflow_analyzer[4176]: # MonetDB/SQL module loaded
+2025-02-28 17:36:54 ERR dataflow_analyzer[4176]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:36:54 ERR dataflow_analyzer[4176]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:36:58 MSG merovingian[3985]: database 'dataflow_analyzer' (4176) has exited with exit status 1
+2025-02-28 17:37:11 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (4-4=0)
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:37:12 MSG dataflow_analyzer[4193]: # MonetDB/SQL module loaded
+2025-02-28 17:37:12 ERR dataflow_analyzer[4193]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:37:12 ERR dataflow_analyzer[4193]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:37:16 MSG merovingian[3985]: database 'dataflow_analyzer' (4193) has exited with exit status 1
+2025-02-28 17:37:16 MSG merovingian[3985]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (5-5=0)
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:37:17 MSG dataflow_analyzer[4211]: # MonetDB/SQL module loaded
+2025-02-28 17:37:17 ERR dataflow_analyzer[4211]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:37:17 ERR dataflow_analyzer[4211]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:37:21 MSG merovingian[3985]: database 'dataflow_analyzer' (4211) has exited with exit status 1
+2025-02-28 17:37:26 ERR merovingian[3985]: message repeated 5 times: client error: database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 17:37:30 ERR merovingian[3985]: client error: no such database: stop
+2025-02-28 17:37:35 ERR merovingian[3985]: client error: no such database: stop
+2025-02-28 17:37:37 ERR merovingian[3985]: client error: no such database: status
+2025-02-28 17:41:23 MSG merovingian[3985]: caught SIGTERM, starting shutdown sequence
+2025-02-28 17:32:33 MSG control[3985]: (local): served status list
+2025-02-28 17:41:23 MSG control[3985]: control channel closed
+2025-02-28 17:37:42 ERR merovingian[3985]: client error: no such database: status
+2025-02-28 17:41:24 ERR merovingian[3985]: strange, process -1 serves database 'stop' which does not exist
+2025-02-28 17:41:24 ERR merovingian[3985]: strange, process -1 serves database 'status' which does not exist
+2025-02-28 17:41:24 MSG merovingian[3985]: Merovingian 11.51.5 stopped
+2025-02-28 17:44:22 MSG merovingian[4370]: Merovingian 11.51.5 (Aug2024-SP1) starting
+2025-02-28 17:44:22 MSG merovingian[4370]: monitoring dbfarm /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data
+2025-02-28 17:44:22 MSG merovingian[4370]: accepting connections on TCP socket ip6-localhost:50000
+2025-02-28 17:44:22 MSG merovingian[4370]: accepting connections on TCP socket localhost:50000
+2025-02-28 17:44:22 MSG merovingian[4370]: accepting connections on UNIX domain socket /tmp/.s.monetdb.50000
+2025-02-28 17:44:22 MSG discovery[4370]: listening for UDP messages on ip6-localhost:50000
+2025-02-28 17:44:22 MSG discovery[4370]: listening for UDP messages on localhost:50000
+2025-02-28 17:44:22 MSG control[4370]: accepting connections on UNIX domain socket /tmp/.s.merovingian.50000
+2025-02-28 17:44:40 MSG control[4370]: (local): served status list
+2025-02-28 17:44:47 MSG merovingian[4370]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (6-6=0)
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:44:48 MSG dataflow_analyzer[4384]: # MonetDB/SQL module loaded
+2025-02-28 17:44:48 ERR dataflow_analyzer[4384]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:44:48 ERR dataflow_analyzer[4384]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:44:52 MSG merovingian[4370]: database 'dataflow_analyzer' (4384) has exited with exit status 1
+2025-02-28 17:44:52 ERR control[4370]: (local): failed to fork mserver: database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 17:58:24 MSG merovingian[4370]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (7-7=0)
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 17:58:25 MSG dataflow_analyzer[4439]: # MonetDB/SQL module loaded
+2025-02-28 17:58:25 ERR dataflow_analyzer[4439]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:58:25 ERR dataflow_analyzer[4439]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 17:58:29 MSG merovingian[4370]: database 'dataflow_analyzer' (4439) has exited with exit status 1
+2025-02-28 17:58:29 ERR control[4370]: !monetdbd: an internal error has occurred 'database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 17:58:34 ERR merovingian[4370]: client error: database 'dataflow_analyzer' appears to shut itself down after starting
+2025-02-28 18:11:01 MSG merovingian[4370]: starting database 'dataflow_analyzer', up min/avg/max: 0s/1s/1s, crash average: 0.00 0.00 0.00 (8-8=0)
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: arguments: /usr/bin/mserver5-11.51.5 --dbpath=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer --set=merovingian_uri=mapi:monetdb://WIN-VDH92E5BG6T:50000/dataflow_analyzer --set=mapi_listenaddr=none --set=mapi_usock=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock --set=monet_vault_key=/mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.vaultkey --set=gdk_nr_threads=12 --set=tablet_threads=12 --set=max_clients=64 --set=sql_optimizer=default_pipe
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # MonetDB 5 server v11.51.5 (Aug2024-SP1)
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # Serving database 'dataflow_analyzer', using 12 threads
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # Compiled for x86_64-pc-linux-gnu/64bit with 128bit integers
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # Found 15.478 GiB available main-memory of which we use 12.614 GiB
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # Copyright (c) 2024 MonetDB Foundation, all rights reserved
+2025-02-28 18:11:02 MSG dataflow_analyzer[4558]: # Visit https://www.monetdb.org/ for further information
+2025-02-28 18:11:03 MSG dataflow_analyzer[4558]: # MonetDB/SQL module loaded
+2025-02-28 18:11:03 ERR dataflow_analyzer[4558]: #main thread: createExceptionInternal: ERROR: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 18:11:03 ERR dataflow_analyzer[4558]: #main thread: mal_init: CRITICAL: IOException:mal_mapi.listen:operation failed: binding to UNIX socket file /mnt/d/Doutorado/DfAnalyzer-Docker/DfAnalyzer-Docker/DfAnalyzer/data/dataflow_analyzer/.mapi.sock failed: Operation not supported
+2025-02-28 18:11:06 MSG merovingian[4370]: database 'dataflow_analyzer' (4558) has exited with exit status 1
